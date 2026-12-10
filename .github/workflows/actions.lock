@@ -3,10 +3,10 @@
 # Docs: https://gh.io/actions-lockfile
 version: 'v0.0.3'
 workflows:
+    '.github/workflows/lint-workflows.yml': []
     '.github/workflows/main.yml':
         - 'actions/checkout@v7.0.1'
         - 'ruby/setup-ruby@v1.346.0'
-    '.github/workflows/require-pinned-github-actions.yml': []
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
