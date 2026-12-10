@@ -7,10 +7,14 @@ on:
 
   pull_request:
 
+permissions: {}
+
 jobs:
   build:
     runs-on: ubuntu-latest
     name: Ruby ${{ matrix.ruby }}
+    permissions:
+      contents: read
     timeout-minutes: 15
     strategy:
       matrix:
