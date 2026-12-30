@@ -19,7 +19,7 @@ jobs:
     strategy:
       matrix:
         ruby:
-          - "3.4.13"
+          - "4.0.10"
 
     steps:
       - uses: actions/checkout@v7.0.1
